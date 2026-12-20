@@ -1,0 +1,4 @@
+interface:
+  display_name: "德州扑克实战陪练"
+  short_description: "六人虚拟筹码桌，练习读牌与下注，支持断点续玩和逐手复盘"
+  default_prompt: "用 $holdem-trainer 开始六人桌练习，行动前不给提示，每手结束后简短复盘。"
